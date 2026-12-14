@@ -1,4 +1,4 @@
-FROM public.ecr.aws/docker/library/postgres:16.15-alpine@sha256:e0e53cfa0884f3cc216a621033e4f38dceb49e52218ac77facc8e48f02973093
+FROM public.ecr.aws/docker/library/postgres:19.0-alpine@sha256:5ff02674c0b20dbb699e58729e56619dec69c9f3f691f303b629c0326f552c89
 
 # A base traz gosu com biblioteca Go sinalizada pelo scanner. O su-exec mantém
 # a troca para postgres sem carregar esse binário; PostgreSQL e digest ficam iguais.
